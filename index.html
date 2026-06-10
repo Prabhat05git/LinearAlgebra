@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linear Algebra Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <aside id="sidebar">
+            <header>
+                <h1>Linear Algebra</h1>
+                <p>Interactive Visualizer</p>
+            </header>
+            <nav id="concept-nav">
+                <!-- Concept modules will be dynamically added here -->
+            </nav>
+            <div id="controls-container">
+                <!-- Contextual controls will be dynamically added here -->
+            </div>
+        </aside>
+        <main id="content-area">
+            <div class="top-tabs">
+                <button class="tab-btn active" data-tab="visualization">Visualization</button>
+                <button class="tab-btn" data-tab="concept">Concept</button>
+            </div>
+            
+            <div id="visualization-view" class="view-panel active">
+                <svg id="vector-plane" width="100%" height="100%">
+                    <!-- SVG elements for grid, axes, and vectors will go here -->
+                </svg>
+                <div id="overlay-info">
+                    <!-- Tooltips, equations, and values will go here -->
+                </div>
+                <div id="tooltip" class="vector-tooltip"></div>
+            </div>
+
+            <div id="concept-view" class="view-panel">
+                <div class="concept-content">
+                    <!-- Text explanations will be injected here -->
+                </div>
+            </div>
+        </main>
+    </div>
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
